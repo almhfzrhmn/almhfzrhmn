@@ -6,7 +6,7 @@ I build mobile apps with Flutter and web apps with JavaScript. I'm also interest
 ## Experience
 
 - **Frontend Developer Intern**, Aceh Regional Library: worked on the frontend of SIMPRUSWIL, a government information system.
-- **Lab Assistant**, [lab / course name], Informatics, Syiah Kuala University.
+- **Lab Assistant**, Mobile Programming and Advanced Database, Informatics, Syiah Kuala University.
 
 ## Project
 
