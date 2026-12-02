@@ -1,6 +1,6 @@
 # Al-Mahfuzh Fadhlur Rohman
 
-Informatics student at Syiah Kuala University, Banda Aceh.
+Informatics fresh graduates from Syiah Kuala University, Banda Aceh.
 I build mobile apps with Flutter and web apps with JavaScript. I'm also interested in UI/UX and in using machine learning inside real products.
 
 ## Experience
@@ -47,5 +47,5 @@ Flutter · FastAPI · Supabase
 </p>
 
 ---
-Banda Aceh, Indonesia · Open to chat in Bahasa Indonesia or English
+Banda Aceh / Medan, Indonesia · Open to chat in Bahasa Indonesia or English
 [Email](mailto:you@example.com) · [LinkedIn](https://linkedin.com/in/username)
